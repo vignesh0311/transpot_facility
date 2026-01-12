@@ -1,0 +1,22 @@
+<h2>Search & Book Ride</h2>
+<div class="searchRide">
+<input placeholder="Your Employee ID" [(ngModel)]="employeeId"><br>
+<input type="time" [(ngModel)]="filterTime"><br>
+
+<select [(ngModel)]="vehicleType">
+  <option value="">All</option>
+  <option>Car</option>
+  <option>Bike</option>
+</select><br>
+
+<button (click)="searchRides()">Search</button>
+</div>
+
+<div *ngFor="let ride of rides">
+  <p>
+    {{ ride.vehicleType }} |
+    {{ ride.pickup }} → {{ ride.destination }} |
+    Seats: {{ ride.vacantSeats }}
+  </p>
+  <button (click)="bookRide(ride.id)">Book</button>
+</div>

@@ -1,0 +1,15 @@
+<h2>Add Ride</h2>
+<div class="addRide">
+<input placeholder="Employee ID" [(ngModel)]="ride.employeeId"><br>
+<select [(ngModel)]="ride.vehicleType">
+  <option>Car</option>
+  <option>Bike</option>
+</select><br>
+<input placeholder="Vehicle No" [(ngModel)]="ride.vehicleNo"><br>
+<input type="number" min="1" [(ngModel)]="ride.vacantSeats"><br>
+<input type="time" [(ngModel)]="ride.time"><br>
+<input placeholder="Pickup Point" [(ngModel)]="ride.pickup"><br>
+<input placeholder="Destination" [(ngModel)]="ride.destination"><br>
+
+<button (click)="addRide()">Add Ride</button>
+</div>

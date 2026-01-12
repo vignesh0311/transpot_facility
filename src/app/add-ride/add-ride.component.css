@@ -1,0 +1,6 @@
+.addRide {
+  display: flex;
+  gap: 10px;
+  border-bottom: 2px solid gray;
+  padding: 1rem;
+}
